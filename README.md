@@ -1,6 +1,6 @@
 # bakertilly.bh website
 
-English and Arabic static site, built to the Baker Tilly website style guide (August 2024). No dependencies; needs Node 20.11 or later.
+Static site, built to the Baker Tilly website style guide (August 2024). No dependencies; needs Node 20.11 or later.
 
 | Command | What it does |
 | --- | --- |
@@ -16,6 +16,8 @@ English and Arabic static site, built to the Baker Tilly website style guide (Au
 - `content/site.json`: legal name, address, phone, email, contact form and approvals.
 - `content/text.json`: all other wording, in both languages.
 
+The site is published in English only. The Arabic text is drafted but not reviewed. To add the Arabic site, set `languages` to `["en", "ar"]` in `site.json`.
+
 `null` means "not confirmed" and shows a green marker on the page. While `draft` is `true` in `site.json`, every page carries a draft bar and search engines are told not to index it.
 
 The contact form appears only when `contactFormEndpoint` is set to a service that receives the enquiries.
@@ -28,7 +30,7 @@ The style guide requires Carnac for headings. It needs a licence (MyFonts). Robo
 
 The site is published by `.github/workflows/pages.yml`. It runs only when someone starts it, so merging a change never publishes by accident.
 
-1. Settings > Pages > Source: choose **GitHub Actions**. A private repository needs GitHub Pro or higher for this; on GitHub Free the repository must be public.
+1. Settings > Pages > Source: choose **GitHub Actions**. This works because the repository is public; a private one would need GitHub Pro or higher.
 2. Actions > Publish website > Run workflow. Tick "Publish as draft" while items are still unconfirmed; otherwise the run stops if `npm run check:release` finds any.
 
 A published site is public even when the repository is private.

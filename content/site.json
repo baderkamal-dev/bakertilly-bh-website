@@ -1,5 +1,6 @@
 {
   "_help": "null means NOT CONFIRMED: the page shows a marked placeholder and `npm run check:release` fails until it is filled in.",
+  "languages": ["en"],
   "draft": true,
   "url": "https://www.bakertilly.bh",
   "networkDirectoryUrl": "https://www.bakertilly.global",

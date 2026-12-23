@@ -14,14 +14,16 @@ const out = join(root, preview ? 'preview' : 'dist');
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
+const langs = site.languages; // ["en"] or ["en", "ar"]
+
 // ---------- what is still unconfirmed ----------
 function outstanding() {
   const list = [];
-  for (const k of ['legalName', 'tradingName', 'address']) for (const l of ['en', 'ar']) if (!site[k][l]) list.push(`site.json: ${k}.${l}`);
+  for (const k of ['legalName', 'tradingName', 'address']) for (const l of langs) if (!site[k][l]) list.push(`site.json: ${k}.${l}`);
   for (const k of ['phone', 'email']) if (!site[k]) list.push(`site.json: ${k}`);
-  for (const [k, v] of Object.entries(site.approvals)) if (!v) list.push(`site.json: approvals.${k}`);
+  for (const [k, v] of Object.entries(site.approvals)) if (!v && !(k === 'arabicReviewed' && !langs.includes('ar'))) list.push(`site.json: approvals.${k}`);
   for (const p of partners) {
-    for (const k of ['title', 'credentials', 'bio']) for (const l of ['en', 'ar']) if (!p[k][l]) list.push(`partners.json: ${p.slug} ${k}.${l}`);
+    for (const k of ['title', 'credentials', 'bio']) for (const l of langs) if (!p[k][l]) list.push(`partners.json: ${p.slug} ${k}.${l}`);
     if (!p.photo) list.push(`partners.json: ${p.slug} photo`);
   }
   if (site.draft) list.push('site.json: draft is still true');
@@ -68,7 +70,7 @@ function header(c) {
 <li><a href="${url('people/')}"${cur('people/')}>${t.people}</a></li>
 <li><a class="btn green" href="${url('contact/')}"${cur('contact/')}>${t.contact}</a></li>
 </ul>
-<div class="tools"><a class="lang" lang="${c.other}" hreflang="${c.other}" href="${url(path === '404' ? '' : path, c.other)}">${t.otherLang}</a>
+<div class="tools">${langs.length < 2 ? '' : `<a class="lang" lang="${c.other}" hreflang="${c.other}" href="${url(path === '404' ? '' : path, c.other)}">${t.otherLang}</a>`}
 <a class="world" href="${site.networkDirectoryUrl}" aria-label="${t.directory}" title="${t.directory}">${icon.globe}</a></div>
 </nav></div></header>
 ${site.draft ? `<div class="alert">${t.draftBar}</div>` : ''}`;
@@ -154,7 +156,7 @@ function layout(c, page) {
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(page.title)} | ${esc(t.site)}</title><meta name="description" content="${esc(page.desc)}">
 ${site.draft || is404 ? '<meta name="robots" content="noindex, nofollow">' : ''}
-${is404 ? '' : `<link rel="canonical" href="${abs(lang)}"><link rel="alternate" hreflang="en" href="${abs('en')}"><link rel="alternate" hreflang="ar" href="${abs('ar')}">`}
+${is404 ? '' : `<link rel="canonical" href="${abs(lang)}">${langs.length < 2 ? '' : langs.map(l => `<link rel="alternate" hreflang="${l}" href="${abs(l)}">`).join('')}`}
 <meta property="og:title" content="${esc(page.title)}"><meta property="og:description" content="${esc(page.desc)}"><meta property="og:type" content="website">
 <link rel="icon" href="${c.asset('img/favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="${c.asset('styles.css')}"><script defer src="${c.asset('nav.js')}"></script></head>
 <body>${header(c)}<main id="main">${page.body}</main>${footer(c)}</body></html>`.replace(/\n+/g, '\n');
@@ -163,7 +165,7 @@ rmSync(out, { recursive: true, force: true });
 cpSync(join(root, 'assets'), join(out, 'assets'), { recursive: true });
 for (const f of ['styles.css', 'nav.js']) cpSync(join(root, 'src', f), join(out, 'assets', f));
 let n = 0;
-for (const lang of ['en', 'ar']) for (const [path, make] of Object.entries(pages)) {
+for (const lang of langs) for (const [path, make] of Object.entries(pages)) {
   const c = ctx(lang, path), dir = join(out, c.full(lang, path));
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'index.html'), layout(c, make(c))); n++;
@@ -173,6 +175,6 @@ writeFileSync(join(out, '404.html'), layout(nf, { title: nf.t.nfTitle, desc: nf.
 if (site.draft) writeFileSync(join(out, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
 else {
   writeFileSync(join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
-  writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'ar/'].flatMap(l => Object.keys(pages).map(p => `<url><loc>${site.url}/${l}${p}</loc></url>`)).join('\n')}\n</urlset>\n`);
+  writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${langs.map(l => l === 'ar' ? 'ar/' : '').flatMap(l => Object.keys(pages).map(p => `<url><loc>${site.url}/${l}${p}</loc></url>`)).join('\n')}\n</urlset>\n`);
 }
 console.log(`Built ${n} pages to ${out}. Outstanding items: ${todo.length}${todo.length ? ' (npm run check:release lists them)' : ''}`);
