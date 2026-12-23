@@ -1,0 +1,12 @@
+{
+  "name": "bakertilly-bh-website",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.11" },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:preview": "node src/build.mjs --preview",
+    "check:release": "node src/build.mjs --release",
+    "dev": "node src/build.mjs && node scripts/serve.mjs"
+  }
+}

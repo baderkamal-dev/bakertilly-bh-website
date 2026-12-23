@@ -1,0 +1,116 @@
+/* Baker Tilly website style guide, August 2024. Page numbers refer to that guide. */
+@font-face{font-family:Roboto;font-weight:300;font-display:swap;src:url(fonts/roboto-latin-300-normal.woff2)format("woff2")}
+@font-face{font-family:Roboto;font-weight:400;font-display:swap;src:url(fonts/roboto-latin-400-normal.woff2)format("woff2")}
+@font-face{font-family:Roboto;font-weight:700;font-display:swap;src:url(fonts/roboto-latin-700-normal.woff2)format("woff2")}
+@font-face{font-family:Roboto;font-weight:900;font-display:swap;src:url(fonts/roboto-latin-900-normal.woff2)format("woff2")}
+@font-face{font-family:"Noto Sans Arabic";font-weight:300;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-300-normal.woff2)format("woff2")}
+@font-face{font-family:"Noto Sans Arabic";font-weight:400;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-400-normal.woff2)format("woff2")}
+@font-face{font-family:"Noto Sans Arabic";font-weight:700;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-700-normal.woff2)format("woff2")}
+@font-face{font-family:"Noto Sans Arabic";font-weight:800 900;font-display:swap;src:url(fonts/noto-sans-arabic-arabic-800-normal.woff2)format("woff2")}
+/* p22: headings are Carnac Extra Bold. When the licence is bought, add the file to assets/fonts and uncomment:
+@font-face{font-family:Carnac;font-weight:900;font-display:swap;src:url(fonts/carnac-extrabold.woff2)format("woff2")} */
+:root{--green:#C9EC51;--charcoal:#2B303A;--aqua:#00BAB3;--aqua15:#E0F2EF;--grey15:#DFE0E1;
+--head:Carnac,Roboto,"Noto Sans Arabic",sans-serif;--body:Roboto,"Noto Sans Arabic",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:400 18px/31.5px var(--body);color:#000;background:#fff;text-align:start}
+h1,h2,h3{font-family:var(--head);font-weight:900;color:var(--charcoal);margin:0;text-wrap:balance}
+h1{font-size:48px;line-height:1}h2{font-size:28px;line-height:37px}h3{font-size:23px;line-height:30px}
+[lang=ar] h1{line-height:1.35}
+p{margin:0 0 18px;max-width:68ch}ul{list-style:none;margin:0;padding:0}img{display:block}
+a{color:inherit}main p a,dd a{font-weight:700;text-decoration:underline}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:clamp(20px,4vw,40px)}
+.narrow>*{max-width:68ch}
+.skip{position:absolute;inset-inline-start:-999px}.skip:focus{inset-inline-start:12px;top:12px;z-index:20;background:#fff;color:#000;padding:8px 16px}
+.i{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.6}.i.lg{width:24px;height:24px}
+[dir=rtl] .flip{transform:scaleX(-1)}
+/* Header, p28-29 */
+.top{background:var(--charcoal);color:#fff;position:relative;z-index:10}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:92px}
+.logo img{width:190px;height:auto}
+nav,nav>ul{display:flex;align-items:center;gap:26px}
+nav a,.sub-btn{color:#fff;text-decoration:none;font:700 15px/1.4 var(--body);white-space:nowrap}
+.sub-btn{background:none;border:0;padding:10px 0;cursor:pointer;display:flex;gap:8px;align-items:center}
+nav>ul>li>a:not(.btn):hover,.sub-btn:hover,.sub-btn[aria-expanded=true],nav [aria-current]:not(.btn),nav [data-in],.tools a:hover{color:var(--green)}
+.has-sub{position:relative}
+.sub{display:none;position:absolute;top:calc(100% + 18px);inset-inline-start:-18px;min-width:270px;background:var(--charcoal);border-top:3px solid var(--green)}
+.sub-btn[aria-expanded=true]+.sub{display:block}
+.sub a{display:block;padding:13px 18px}.sub a:hover{background:#fff;color:var(--charcoal)}
+.tools{display:flex;align-items:center;gap:16px}.lang{border:1px solid #fff;border-radius:3px;padding:3px 9px}
+.world{display:flex}.burger{display:none}
+/* Buttons, p30-31 */
+.btn{display:inline-block;border-radius:99px;padding:10px 26px;font:700 16px/1.4 var(--body);text-decoration:none;border:0;cursor:pointer}
+.btn.green,main .btn.green{background:var(--green);color:var(--charcoal)}.btn.green:hover{background:#fff}
+.btn.dark{background:var(--charcoal);color:#fff}.btn.dark:hover{background:var(--aqua)}
+.btn.line{color:#fff;box-shadow:inset 0 0 0 2px #fff}.btn.line:hover{background:var(--aqua);box-shadow:none}
+/* Alert bar, p35 */
+.alert{background:var(--green);color:var(--charcoal);font-weight:700;font-size:15px;line-height:1.5;padding:9px clamp(20px,4vw,40px)}
+.tbc{background:var(--green);color:#000;padding:2px 8px;font-weight:400;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* Banners, p34. Solid charcoal with the growth symbol at 15% white, p19 */
+.banner{background:var(--charcoal);color:#fff;position:relative;overflow:hidden;display:flex;align-items:center;min-height:min(330px,50vh)}
+.banner .wrap{width:100%;position:relative;padding-block:48px}
+.banner h1{color:#fff;max-width:18ch}.banner p{margin:18px 0 0;max-width:46ch}
+.symbol{position:absolute;opacity:.15;height:210%;width:auto;top:-18%;inset-inline-end:-9%}
+.hero{min-height:min(520px,50vh)}.hero h1{font-size:68px;line-height:75px}.hero p{font-size:20px}.hero .btn{margin-top:28px}
+.crumb{display:inline-flex;align-items:center;gap:10px;border:1px solid #fff;border-radius:99px;padding:4px 16px;margin-bottom:22px;font-size:14px;line-height:1.5;font-weight:700;color:#fff;text-decoration:none}
+.crumb:hover{background:var(--aqua);border-color:var(--aqua)}
+.band{padding-block:72px}.aqua{background:var(--aqua15)}
+.lead{margin-top:10px;margin-bottom:34px}.band h2+p:not(.lead),.band h2+dl{margin-top:14px}.band p+h2,.band form+h2{margin-top:36px}
+.band .btn{margin-top:18px}.people+.btn{margin-top:34px}
+/* Services, p10 */
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.service{min-width:0;position:relative;border:1px solid var(--grey15);display:flex;flex-direction:column}
+.word{background:var(--green);height:112px;overflow:hidden;position:relative;display:block;font:900 92px/1 var(--head);color:var(--green);-webkit-text-stroke:2.5px var(--charcoal);paint-order:stroke fill;white-space:nowrap}
+.word{padding:48px 0 0 12px}.word img{position:absolute;opacity:.15;height:230px;top:-30px;inset-inline-end:-20px}
+.service>div{padding:20px 20px 24px}.service h2,.service h3{font-size:23px;line-height:30px}
+.service p{margin:10px 0 0;font-size:16px;line-height:26px}
+.service a,.person h2 a,.person h3 a{text-decoration:none}.service a::after,.person h2 a::after,.person h3 a::after{content:"";position:absolute;inset:0}
+.service:hover a,.person:hover h2 a,.person:hover h3 a{text-decoration:underline}
+/* Staff profiles, p41 */
+.people{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.people.one{grid-template-columns:1fr}
+.person{position:relative;background:#fff;color:#000;display:flex;min-height:160px}
+.photo{object-fit:cover;object-position:top;background:var(--grey15);flex:none}
+.person .photo{width:160px;height:160px}.person>div{padding:20px 22px}
+.person h2,.person h3{font-size:23px;line-height:30px}.person p{font-weight:300;margin:4px 0 0;line-height:26px}
+.empty{display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;line-height:22px;padding:10px}
+.social{position:relative;z-index:1;display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--charcoal);color:#fff;margin-top:10px}
+.profile .social,.foot .social{background:#fff;color:var(--charcoal)}
+.profile .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px}
+.profile .job{font-weight:700}.profile .job+p{margin-top:2px}.profile .btn{margin-top:22px;display:table}
+.profile .photo{width:280px;height:280px}
+.split{display:grid;grid-template-columns:1fr 390px;gap:64px;align-items:start}
+.intro{font-size:23px;line-height:36px;color:var(--charcoal)}
+.ticks{margin-top:14px}.ticks li{padding:11px 0;border-bottom:1px solid var(--grey15)}
+.box{background:var(--charcoal);color:#fff;padding:30px}.box h2{color:#fff}.box.light{background:var(--aqua15);color:#000;padding:22px}.box.light h2{color:var(--charcoal);margin-bottom:14px}
+.box .person .photo{width:112px;height:auto;min-height:128px}.box .person{min-height:128px}.box .person>div{padding:14px 16px}.box .person h3{font-size:18px;line-height:27px}.box .person p{font-size:16px;line-height:24px}
+.inds{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 34px}.inds li{border-top:3px solid var(--aqua);padding-top:18px}.inds p{margin:6px 0 0}.inds h2{font-size:23px;line-height:30px}
+dl{display:grid;grid-template-columns:110px 1fr;gap:12px 18px;margin:0}dt{font-weight:700}dd{margin:0}
+form{display:grid;gap:6px;max-width:620px;margin-bottom:44px}form label{font-weight:700;font-size:16px;margin-top:10px}
+input:not([type=checkbox]),textarea{font:inherit;padding:9px 14px;border:1px solid #767a82;border-radius:3px;width:100%}
+input:focus,textarea:focus{border-color:var(--aqua)}.check{display:flex;gap:10px;font-weight:400!important}.req{color:#b3261e}form .btn{justify-self:start}
+.call{background:var(--charcoal);color:#fff}.call+*{border-top:0}.call .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;padding-block:52px}
+.call h2{color:#fff}.call p{margin:8px 0 0}.call .btn{flex:none}
+/* Footer, p28 */
+.foot{background:var(--charcoal);color:#fff;font-size:15px;line-height:28px;border-top:1px solid #555a64}
+.foot-in{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:24px 72px;padding-block:34px 22px}
+.foot a{text-decoration:none}.foot a:hover{text-decoration:underline}.foot-tag{justify-self:end;font:900 20px/1.4 var(--head)}
+.small{font-size:13px;line-height:22px;padding-block:14px 24px}
+@media(max-width:1020px){
+.services{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:44px}.inds{grid-template-columns:repeat(2,1fr)}
+.top-in{min-height:76px}.logo img{width:158px}
+.burger{display:flex;align-items:center;gap:10px;background:none;border:0;color:#fff;font:700 15px var(--body);padding:12px 0;cursor:pointer}
+.burger i{width:22px;height:14px;border-block:2px solid;position:relative}.burger i::after{content:"";position:absolute;inset-inline:0;top:4px;border-top:2px solid}
+nav{display:none}nav.open{display:block;position:absolute;inset-inline:0;top:100%;background:var(--charcoal);padding:8px 20px 28px;border-top:1px solid #555a64}
+nav>ul{display:block}nav>ul>li{border-bottom:1px solid #555a64}nav>ul>li:last-child{border:0;padding:20px 0}
+nav>ul>li>a:not(.btn),.sub-btn{display:flex;width:100%;justify-content:space-between;padding:15px 0;font-size:17px}
+.sub{position:static;border:0;padding-bottom:10px}
+}
+@media(max-width:760px){
+h1{font-size:30px;line-height:36px}h2,.intro{line-height:36px}.hero h1{font-size:36px;line-height:40px}[lang=ar] .hero h1{line-height:1.4}
+.banner{min-height:260px}.hero{min-height:440px}.band{padding-block:52px}
+.people,.services,.inds{grid-template-columns:1fr}.person .photo{width:120px;height:auto}.person{min-height:150px}.person>div{padding:16px}
+.profile .wrap{flex-direction:column-reverse;align-items:flex-start;gap:26px}.profile .photo{width:220px;height:220px}
+.call .wrap{flex-direction:column;align-items:flex-start}
+.foot-in{grid-template-columns:1fr 1fr;gap:20px}.foot-tag{justify-self:start}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "audit-and-assurance",
+    "name": { "en": "Audit and assurance", "ar": "التدقيق والتأكيد" },
+    "word": "Audit",
+    "summary": { "en": "The professional distance to see clearly. The partner-led service to support you at every stage.", "ar": "مسافة مهنية تتيح رؤية واضحة، وخدمة يقودها الشركاء لدعمكم في كل مرحلة." },
+    "intro": { "en": "Owners, lenders and regulators all rely on your numbers. We examine them independently, explain what we find in plain language, and raise issues early enough for you to act.", "ar": "يعتمد الملاك والممولون والجهات الرقابية على أرقامكم. نفحصها باستقلالية، ونشرح نتائجنا بلغة واضحة، وننبهكم إلى المسائل في وقت يسمح لكم بالتصرف." },
+    "offerings": { "en": ["Statutory audit of financial statements under IFRS", "Reviews of interim financial information", "Agreed-upon procedures", "Fraud investigations", "Financial reporting and IFRS support, where independence rules allow"], "ar": ["التدقيق النظامي للقوائم المالية وفق المعايير الدولية (IFRS)", "مراجعة المعلومات المالية المرحلية", "الإجراءات المتفق عليها", "التحقيق في قضايا الاحتيال", "دعم إعداد التقارير المالية وفق المعايير الدولية بما تسمح به قواعد الاستقلالية"] },
+    "contacts": ["eyad-husain", "hashem-abu-farha"]
+  },
+  {
+    "slug": "tax",
+    "name": { "en": "Tax", "ar": "الضرائب" },
+    "word": "Tax",
+    "summary": { "en": "Talk to the tax experts who talk to each other, finding solutions across borders and specialisms.", "ar": "تحدثوا إلى خبراء ضرائب يتواصلون فيما بينهم لإيجاد الحلول عبر الحدود والتخصصات." },
+    "intro": { "en": "Tax in Bahrain is changing, and groups that trade across the Gulf face more than one set of rules. We help you understand what applies, meet your deadlines and plan ahead.", "ar": "تشهد الضرائب في البحرين تغيراً مستمراً، وتواجه المجموعات العاملة في الخليج أكثر من منظومة قواعد. نساعدكم على فهم ما ينطبق عليكم والالتزام بالمواعيد والتخطيط للمستقبل." },
+    "offerings": { "en": ["VAT registration, returns and advice", "VAT health checks and support with tax authority reviews", "Domestic minimum top-up tax for multinational groups", "Transfer pricing", "Cross-border and group structuring"], "ar": ["التسجيل في ضريبة القيمة المضافة وإقراراتها والاستشارات المتعلقة بها", "فحص الالتزام بضريبة القيمة المضافة والدعم أثناء مراجعات الجهة الضريبية", "الضريبة التكميلية المحلية للمجموعات متعددة الجنسيات", "تسعير المعاملات", "الهيكلة عبر الحدود وهيكلة المجموعات"] },
+    "contacts": ["eyad-husain"]
+  },
+  {
+    "slug": "advisory",
+    "name": { "en": "Advisory", "ar": "الخدمات الاستشارية" },
+    "word": "Advisory",
+    "summary": { "en": "Incisive, insightful advice – delivered by a partner-led team that knows you and your business.", "ar": "مشورة دقيقة وعميقة يقدمها فريق يقوده الشركاء ويعرفكم ويعرف أعمالكم." },
+    "intro": { "en": "Whether you are buying a business, restructuring debt or tightening controls, you work directly with a partner who has done it before.", "ar": "سواء كنتم بصدد الاستحواذ على شركة أو إعادة هيكلة الديون أو تعزيز الرقابة، ستعملون مباشرة مع شريك سبق له القيام بذلك." },
+    "offerings": { "en": ["Mergers, acquisitions and transaction support", "Debt advisory and restructuring", "Business valuation and financial modelling", "Internal audit", "Corporate governance, policies and procedures", "Risk management and internal controls"], "ar": ["دعم عمليات الاندماج والاستحواذ والصفقات", "استشارات الديون وإعادة الهيكلة", "تقييم الأعمال والنمذجة المالية", "التدقيق الداخلي", "حوكمة الشركات والسياسات والإجراءات", "إدارة المخاطر والرقابة الداخلية"] },
+    "contacts": ["sameer-maka"]
+  },
+  {
+    "slug": "cybersecurity-and-digital",
+    "name": { "en": "Cybersecurity and digital", "ar": "الأمن السيبراني والتحول الرقمي" },
+    "word": "Cyber",
+    "summary": { "en": "Protect what you have built, and make technology work harder for what comes next.", "ar": "احموا ما بنيتموه، واجعلوا التقنية تخدم ما هو قادم." },
+    "intro": { "en": "We help boards and management see their real cyber risk, fix what matters first and invest in technology with confidence.", "ar": "نساعد مجالس الإدارة والإدارات التنفيذية على رؤية المخاطر السيبرانية الفعلية ومعالجة الأهم أولاً والاستثمار في التقنية بثقة." },
+    "offerings": { "en": ["Cybersecurity assessments and strategy", "Penetration testing and vulnerability assessment", "ISO/IEC 27001 implementation support", "IT audit", "Data protection and privacy", "Technology advisory and digital transformation"], "ar": ["تقييم الأمن السيبراني ووضع استراتيجيته", "اختبار الاختراق وتقييم الثغرات", "دعم تطبيق معيار ISO/IEC 27001", "تدقيق تقنية المعلومات", "حماية البيانات والخصوصية", "الاستشارات التقنية والتحول الرقمي"] },
+    "contacts": ["bader-kamal"]
+  }
+]

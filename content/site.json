@@ -1,0 +1,20 @@
+{
+  "_help": "null means NOT CONFIRMED: the page shows a marked placeholder and `npm run check:release` fails until it is filled in.",
+  "draft": true,
+  "url": "https://www.bakertilly.bh",
+  "networkDirectoryUrl": "https://www.bakertilly.global",
+  "legalName": { "en": null, "ar": null },
+  "tradingName": { "en": null, "ar": null },
+  "address": { "en": null, "ar": null },
+  "phone": null,
+  "email": null,
+  "linkedin": null,
+  "contactFormEndpoint": null,
+  "approvals": {
+    "serviceCopyApproved": false,
+    "arabicReviewed": false,
+    "legalAndPrivacyReviewed": false,
+    "brandApproved": false,
+    "carnacFontInstalled": false
+  }
+}

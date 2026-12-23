@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "hashem-abu-farha",
+    "name": { "en": "Hashem Abu Farha", "ar": "هاشم أبو فرحة" },
+    "title": { "en": "Chairman of the Board", "ar": "رئيس مجلس الإدارة" },
+    "credentials": { "en": "CPA, JACPA, Bachelor of Accounting", "ar": "محاسب قانوني معتمد (CPA)، عضو JACPA، بكالوريوس في المحاسبة" },
+    "photo": "hashem-abu-farha.png",
+    "linkedin": null,
+    "bio": {
+      "en": [
+        "Hashem has over 30 years of experience in audit and fraud investigations, corporate governance, accounting system development and ERP implementation. His work spans sectors including manufacturing, financial services and banking, healthcare, construction, and oil and gas.",
+        "He was previously with Deloitte, and served as CFO for several large companies based in the Kingdom of Saudi Arabia."
+      ],
+      "ar": [
+        "يتمتع هاشم بخبرة تزيد على 30 عاماً في التدقيق والتحقيق في قضايا الاحتيال وحوكمة الشركات وتطوير الأنظمة المحاسبية وتطبيق أنظمة تخطيط موارد المؤسسات. ويشمل عمله قطاعات التصنيع والخدمات المالية والمصرفية والرعاية الصحية والإنشاءات والنفط والغاز.",
+        "عمل سابقاً لدى ديلويت، وشغل منصب المدير المالي في عدد من الشركات الكبرى في المملكة العربية السعودية."
+      ]
+    }
+  },
+  {
+    "slug": "bader-altamimi",
+    "name": { "en": "Bader Altamimi", "ar": "بدر التميمي" },
+    "title": { "en": "CEO and Senior Partner", "ar": "الرئيس التنفيذي وشريك أول" },
+    "credentials": { "en": "CPA, JACPA, Bachelor of Accounting", "ar": "محاسب قانوني معتمد (CPA)، عضو JACPA، بكالوريوس في المحاسبة" },
+    "photo": "bader-altamimi.png",
+    "linkedin": null,
+    "bio": {
+      "en": [
+        "Bader has over 17 years of consulting and auditing experience across Big Four accounting firms and Saudi Aramco. His areas of work include auditing, financial and accounting systems development, internal control systems, and other financial and management consulting services.",
+        "He has served clients across manufacturing, investments, insurance, healthcare, construction and hospitality."
+      ],
+      "ar": [
+        "يتمتع بدر بخبرة تزيد على 17 عاماً في الاستشارات والتدقيق لدى شركات المحاسبة الأربع الكبرى وأرامكو السعودية. وتشمل مجالات عمله التدقيق وتطوير الأنظمة المالية والمحاسبية وأنظمة الرقابة الداخلية وغيرها من الاستشارات المالية والإدارية.",
+        "قدّم خدماته لعملاء في قطاعات التصنيع والاستثمار والتأمين والرعاية الصحية والإنشاءات والضيافة."
+      ]
+    }
+  },
+  {
+    "slug": "eyad-husain",
+    "name": { "en": "Eyad Husain", "ar": "إياد حسين" },
+    "title": { "en": "Managing Partner and Country Head, Bahrain", "ar": "الشريك المدير ورئيس مكتب البحرين" },
+    "credentials": { "en": "CPA", "ar": "محاسب قانوني معتمد (CPA)" },
+    "photo": "eyad-husain.png",
+    "linkedin": null,
+    "bio": {
+      "en": [
+        "Eyad brings over 26 years of specialised experience in internal and external audit, taxation, legal matters, company structures, policies and procedures, and control environments.",
+        "Previous roles include Big Four accounting firms KPMG and PwC in Bahrain."
+      ],
+      "ar": [
+        "خبرة متخصصة تزيد على 26 عاماً في التدقيق الداخلي والخارجي والضرائب والمسائل القانونية وهياكل الشركات والسياسات والإجراءات وبيئة الرقابة.",
+        "تشمل الخبرات السابقة العمل لدى شركتي كي بي إم جي وبرايس ووترهاوس كوبرز في البحرين، وهما من شركات المحاسبة الأربع الكبرى."
+      ]
+    }
+  },
+  {
+    "slug": "bader-kamal",
+    "name": { "en": "Bader Kamal", "ar": "بدر كمال" },
+    "title": { "en": null, "ar": null },
+    "credentials": { "en": null, "ar": null },
+    "photo": null,
+    "linkedin": null,
+    "bio": { "en": null, "ar": null }
+  },
+  {
+    "slug": "sameer-maka",
+    "name": { "en": "Sameer Maka", "ar": "سمير ماكا" },
+    "title": { "en": "Partner, Advisory", "ar": "شريك، الخدمات الاستشارية" },
+    "credentials": { "en": "MS Finance, PGP", "ar": "ماجستير في المالية، PGP" },
+    "photo": "sameer-maka.png",
+    "linkedin": null,
+    "bio": {
+      "en": [
+        "Sameer has over 17 years of experience in the financial industry. He has been involved in multi-billion-dollar M&A transactions in the region, and has assisted companies with debt restructuring.",
+        "He previously worked with KPMG and the credit rating agency S&P, and has supported the execution of several marquee M&A transactions in the region."
+      ],
+      "ar": [
+        "يتمتع سمير بخبرة تزيد على 17 عاماً في القطاع المالي. وقد شارك في صفقات اندماج واستحواذ بمليارات الدولارات في المنطقة، وساعد شركات في إعادة هيكلة ديونها.",
+        "عمل سابقاً لدى كي بي إم جي ووكالة التصنيف الائتماني ستاندرد آند بورز، وأسهم في تنفيذ عدد من أبرز صفقات الاندماج والاستحواذ في المنطقة."
+      ]
+    }
+  }
+]
