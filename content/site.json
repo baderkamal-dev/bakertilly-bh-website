@@ -1,13 +1,23 @@
 {
   "_help": "null means NOT CONFIRMED: the page shows a marked placeholder and `npm run check:release` fails until it is filled in.",
+  "languages": ["en"],
   "draft": true,
   "url": "https://www.bakertilly.bh",
   "networkDirectoryUrl": "https://www.bakertilly.global",
-  "legalName": { "en": null, "ar": null },
-  "tradingName": { "en": null, "ar": null },
-  "address": { "en": null, "ar": null },
-  "phone": null,
-  "email": null,
+  "legalName": {
+    "en": "Baker Tilly Bahrain Audit Consulting",
+    "ar": null
+  },
+  "tradingName": {
+    "en": "Baker Tilly",
+    "ar": "بيكر تيلي"
+  },
+  "address": {
+    "en": "Office 94, 10th Floor, The Address Business Center, Building 2790, Road 2835, Block 428, Seef Area, Bahrain",
+    "ar": "مكتب 94، الطابق 10، ذا أدريس بزنس سنتر، مبنى 2790، طريق 2835، مجمع 428، منطقة السيف، البحرين"
+  },
+  "phone": "+973 13114540",
+  "email": "bkamal@bakertilly.bh",
   "linkedin": null,
   "contactFormEndpoint": null,
   "approvals": {

@@ -1,9 +1,18 @@
 [
   {
     "slug": "hashem-abu-farha",
-    "name": { "en": "Hashem Abu Farha", "ar": "هاشم أبو فرحة" },
-    "title": { "en": "Chairman of the Board", "ar": "رئيس مجلس الإدارة" },
-    "credentials": { "en": "CPA, JACPA, Bachelor of Accounting", "ar": "محاسب قانوني معتمد (CPA)، عضو JACPA، بكالوريوس في المحاسبة" },
+    "name": {
+      "en": "Hashem Abu Farha",
+      "ar": "هاشم أبو فرحة"
+    },
+    "title": {
+      "en": "Chairman of the Board",
+      "ar": "رئيس مجلس الإدارة"
+    },
+    "credentials": {
+      "en": "CPA, JACPA, Bachelor of Accounting",
+      "ar": "محاسب قانوني معتمد (CPA)، عضو JACPA، بكالوريوس في المحاسبة"
+    },
     "photo": "hashem-abu-farha.png",
     "linkedin": null,
     "bio": {
@@ -15,13 +24,24 @@
         "يتمتع هاشم بخبرة تزيد على 30 عاماً في التدقيق والتحقيق في قضايا الاحتيال وحوكمة الشركات وتطوير الأنظمة المحاسبية وتطبيق أنظمة تخطيط موارد المؤسسات. ويشمل عمله قطاعات التصنيع والخدمات المالية والمصرفية والرعاية الصحية والإنشاءات والنفط والغاز.",
         "عمل سابقاً لدى ديلويت، وشغل منصب المدير المالي في عدد من الشركات الكبرى في المملكة العربية السعودية."
       ]
-    }
+    },
+    "email": null,
+    "mobile": null
   },
   {
     "slug": "bader-altamimi",
-    "name": { "en": "Bader Altamimi", "ar": "بدر التميمي" },
-    "title": { "en": "CEO and Senior Partner", "ar": "الرئيس التنفيذي وشريك أول" },
-    "credentials": { "en": "CPA, JACPA, Bachelor of Accounting", "ar": "محاسب قانوني معتمد (CPA)، عضو JACPA، بكالوريوس في المحاسبة" },
+    "name": {
+      "en": "Bader Altamimi",
+      "ar": "بدر التميمي"
+    },
+    "title": {
+      "en": "CEO and Senior Partner",
+      "ar": "الرئيس التنفيذي وشريك أول"
+    },
+    "credentials": {
+      "en": "CPA, JACPA, Bachelor of Accounting",
+      "ar": "محاسب قانوني معتمد (CPA)، عضو JACPA، بكالوريوس في المحاسبة"
+    },
     "photo": "bader-altamimi.png",
     "linkedin": null,
     "bio": {
@@ -33,13 +53,24 @@
         "يتمتع بدر بخبرة تزيد على 17 عاماً في الاستشارات والتدقيق لدى شركات المحاسبة الأربع الكبرى وأرامكو السعودية. وتشمل مجالات عمله التدقيق وتطوير الأنظمة المالية والمحاسبية وأنظمة الرقابة الداخلية وغيرها من الاستشارات المالية والإدارية.",
         "قدّم خدماته لعملاء في قطاعات التصنيع والاستثمار والتأمين والرعاية الصحية والإنشاءات والضيافة."
       ]
-    }
+    },
+    "email": null,
+    "mobile": null
   },
   {
     "slug": "eyad-husain",
-    "name": { "en": "Eyad Husain", "ar": "إياد حسين" },
-    "title": { "en": "Managing Partner and Country Head, Bahrain", "ar": "الشريك المدير ورئيس مكتب البحرين" },
-    "credentials": { "en": "CPA", "ar": "محاسب قانوني معتمد (CPA)" },
+    "name": {
+      "en": "Eyad Husain",
+      "ar": "إياد حسين"
+    },
+    "title": {
+      "en": "Managing Partner and Country Head, Bahrain",
+      "ar": "الشريك المدير ورئيس مكتب البحرين"
+    },
+    "credentials": {
+      "en": "CPA",
+      "ar": "محاسب قانوني معتمد (CPA)"
+    },
     "photo": "eyad-husain.png",
     "linkedin": null,
     "bio": {
@@ -51,22 +82,53 @@
         "خبرة متخصصة تزيد على 26 عاماً في التدقيق الداخلي والخارجي والضرائب والمسائل القانونية وهياكل الشركات والسياسات والإجراءات وبيئة الرقابة.",
         "تشمل الخبرات السابقة العمل لدى شركتي كي بي إم جي وبرايس ووترهاوس كوبرز في البحرين، وهما من شركات المحاسبة الأربع الكبرى."
       ]
-    }
+    },
+    "email": null,
+    "mobile": null
   },
   {
     "slug": "bader-kamal",
-    "name": { "en": "Bader Kamal", "ar": "بدر كمال" },
-    "title": { "en": null, "ar": null },
-    "credentials": { "en": null, "ar": null },
-    "photo": null,
+    "name": {
+      "en": "Bader Kamal",
+      "ar": "بدر كمال"
+    },
+    "title": {
+      "en": "Partner, Cybersecurity and IT Advisory",
+      "ar": "شريك، الأمن السيبراني واستشارات تقنية المعلومات"
+    },
+    "credentials": {
+      "en": "MBA, CISA, CEH, ISO/IEC 27001 Lead Auditor, ISO 22301 Lead Auditor, MCP, AWS Certified Cloud Practitioner",
+      "ar": "ماجستير إدارة الأعمال (MBA)، ‏CISA، ‏CEH، مدقق رئيسي ISO/IEC 27001، مدقق رئيسي ISO 22301، ‏MCP، ‏AWS Certified Cloud Practitioner"
+    },
+    "photo": "bader-kamal.png",
     "linkedin": null,
-    "bio": { "en": null, "ar": null }
+    "bio": {
+      "en": [
+        "Bader has more than 20 years of experience leading technology and information security work across the Gulf, building and leading cybersecurity and IT advisory teams for banks, government bodies, regulators and energy-sector organisations.",
+        "Areas of expertise include security governance, security assessments, technical reviews and threat modelling, IT audit and regulatory compliance in telecoms, banking and financial services. A more recent focus is helping organisations adopt AI securely, with ISO/IEC 42001 governance."
+      ],
+      "ar": [
+        "خبرة تزيد على 20 عاماً في قيادة أعمال التقنية وأمن المعلومات في منطقة الخليج، وفي بناء وقيادة فرق الأمن السيبراني واستشارات تقنية المعلومات لخدمة البنوك والجهات الحكومية والرقابية ومؤسسات قطاع الطاقة.",
+        "تشمل مجالات الخبرة حوكمة الأمن والتقييمات الأمنية والمراجعات التقنية ونمذجة التهديدات وتدقيق تقنية المعلومات والامتثال التنظيمي في قطاعات الاتصالات والبنوك والخدمات المالية. ومن مجالات التركيز الحديثة مساعدة المؤسسات على تبني الذكاء الاصطناعي بأمان وفق حوكمة ISO/IEC 42001."
+      ]
+    },
+    "email": "bkamal@bakertilly.bh",
+    "mobile": "+973 39403366"
   },
   {
     "slug": "sameer-maka",
-    "name": { "en": "Sameer Maka", "ar": "سمير ماكا" },
-    "title": { "en": "Partner, Advisory", "ar": "شريك، الخدمات الاستشارية" },
-    "credentials": { "en": "MS Finance, PGP", "ar": "ماجستير في المالية، PGP" },
+    "name": {
+      "en": "Sameer Maka",
+      "ar": "سمير ماكا"
+    },
+    "title": {
+      "en": "Partner, Advisory",
+      "ar": "شريك، الخدمات الاستشارية"
+    },
+    "credentials": {
+      "en": "MS Finance, PGP",
+      "ar": "ماجستير في المالية، PGP"
+    },
     "photo": "sameer-maka.png",
     "linkedin": null,
     "bio": {
@@ -78,6 +140,8 @@
         "يتمتع سمير بخبرة تزيد على 17 عاماً في القطاع المالي. وقد شارك في صفقات اندماج واستحواذ بمليارات الدولارات في المنطقة، وساعد شركات في إعادة هيكلة ديونها.",
         "عمل سابقاً لدى كي بي إم جي ووكالة التصنيف الائتماني ستاندرد آند بورز، وأسهم في تنفيذ عدد من أبرز صفقات الاندماج والاستحواذ في المنطقة."
       ]
-    }
+    },
+    "email": null,
+    "mobile": null
   }
 ]

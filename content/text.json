@@ -1,52 +1,206 @@
 {
   "en": {
-    "site": "Baker Tilly Bahrain", "tagline": "Now, for tomorrow", "skip": "Skip to content", "menu": "Menu", "close": "Close",
-    "about": "About us", "services": "Services", "industries": "Industries", "people": "Our people", "contact": "Contact", "legal": "Legal and privacy", "home": "Home", "allServices": "All services",
-    "otherLang": "العربية", "directory": "Baker Tilly worldwide", "readMore": "Read more", "viewProfile": "View profile", "contactTeam": "Contact the team",
-    "tbc": "To be confirmed", "draftBar": "Draft for review. Highlighted items are not yet confirmed.",
-    "heroSub": "Audit, tax, advisory and cybersecurity for businesses in Bahrain.", "heroCta": "About our firm",
+    "site": "Baker Tilly Bahrain",
+    "tagline": "Now, for tomorrow",
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "about": "About us",
+    "services": "Services",
+    "industries": "Industries",
+    "people": "Our people",
+    "contact": "Contact",
+    "legal": "Legal and privacy",
+    "home": "Home",
+    "allServices": "All services",
+    "otherLang": "العربية",
+    "directory": "Baker Tilly worldwide",
+    "readMore": "Read more",
+    "viewProfile": "View profile",
+    "contactTeam": "Contact the team",
+    "tbc": "To be confirmed",
+    "draftBar": "Draft for review. Highlighted items are not yet confirmed.",
+    "heroSub": "Audit, tax, advisory and cybersecurity for businesses in Bahrain.",
+    "heroCta": "About our firm",
     "servicesIntro": "When the fundamentals are taken care of, you can focus on what matters: growing your business, not your to-do list.",
     "peopleIntro": "The people who lead our work, and who you will deal with directly.",
-    "homePeople": "Meet our leadership", "homePeopleCta": "Meet the team",
-    "ctaTitle": "It all starts with a conversation", "ctaText": "About your goals, questions and challenges. And about the perspective, advice and relationship you’ll gain.",
-    "aboutTitle": "Local knowledge, led by partners", "aboutText": ["Baker Tilly Bahrain provides audit and assurance, tax, advisory, and cybersecurity and digital services to businesses in the Kingdom.", "Our leaders bring experience from Big Four firms, industry and finance across Bahrain and Saudi Arabia. When you work with us, a partner stays close to your work from start to finish."],
+    "homePeople": "Meet our leadership",
+    "homePeopleCta": "Meet the team",
+    "ctaTitle": "It all starts with a conversation",
+    "ctaText": "About your goals, questions and challenges. And about the perspective, advice and relationship you’ll gain.",
+    "aboutTitle": "Local knowledge, led by partners",
+    "aboutText": [
+      "Baker Tilly Bahrain provides audit and assurance, tax, advisory, and cybersecurity and digital services to businesses in the Kingdom.",
+      "Our leaders bring experience from Big Four firms, industry and finance across Bahrain and Saudi Arabia. When you work with us, a partner stays close to your work from start to finish."
+    ],
     "globalTitle": "Globally connected",
-    "globalText": ["We are an independent member firm of Baker Tilly International, a global top 10 professional services network.", "At Baker Tilly, we care about you and the impact you make. That’s why we’re fully committed to your journey, wherever your ambitions take you. Our global team of local experts is here to help you unlock your growth potential.", "Because the steps you take today define your tomorrow. Baker Tilly – Now, for tomorrow."],
-    "helpWith": "How we can help", "yourContact": "Your contact",
+    "globalText": [
+      "We are an independent member firm of Baker Tilly International, a global top 10 professional services network.",
+      "At Baker Tilly, we care about you and the impact you make. That’s why we’re fully committed to your journey, wherever your ambitions take you. Our global team of local experts is here to help you unlock your growth potential.",
+      "Because the steps you take today define your tomorrow. Baker Tilly – Now, for tomorrow."
+    ],
+    "helpWith": "How we can help",
+    "yourContact": "Your contact",
     "industriesIntro": "Every sector has its own pressures. Our leaders have worked with and within these industries.",
-    "industryList": [["Financial services and banking","Banks, investment firms and insurers."],["Construction and real estate","Contractors, developers and property owners."],["Oil and gas","Energy companies and the businesses that supply them."],["Manufacturing","Producers, from local plants to regional groups."],["Healthcare","Hospitals, clinics and healthcare providers."],["Hospitality","Hotels, restaurants and leisure operators."]],
-    "back": "Back to", "qualifications": "Qualifications", "bioPending": "Profile to be added",
-    "office": "Our office", "address": "Address", "phone": "Phone", "email": "Email", "network": "Network directory", "networkText": "Explore the global network of Baker Tilly member firms.", "networkCta": "Explore our network",
-    "fName": "Name", "fEmail": "Email", "fCompany": "Company", "fMessage": "Message", "fConsent": "I have read and agree to the", "submit": "Submit", "required": "required",
+    "industryList": [
+      [
+        "Financial services and banking",
+        "Banks, investment firms and insurers."
+      ],
+      [
+        "Construction and real estate",
+        "Contractors, developers and property owners."
+      ],
+      [
+        "Oil and gas",
+        "Energy companies and the businesses that supply them."
+      ],
+      [
+        "Manufacturing",
+        "Producers, from local plants to regional groups."
+      ],
+      [
+        "Healthcare",
+        "Hospitals, clinics and healthcare providers."
+      ],
+      [
+        "Hospitality",
+        "Hotels, restaurants and leisure operators."
+      ]
+    ],
+    "back": "Back to",
+    "qualifications": "Qualifications",
+    "bioPending": "Profile to be added",
+    "office": "Our office",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "network": "Network directory",
+    "networkText": "Explore the global network of Baker Tilly member firms.",
+    "networkCta": "Explore our network",
+    "fName": "Name",
+    "fEmail": "Email",
+    "fCompany": "Company",
+    "fMessage": "Message",
+    "fConsent": "I have read and agree to the",
+    "submit": "Submit",
+    "required": "required",
     "disclaimer": "{legal} trading as {trading} is a member of the global network of Baker Tilly International Ltd, the members of which are separate and independent legal entities.",
-    "disclaimerTitle": "Disclaimer", "disclaimerText": ["Baker Tilly and Baker Tilly International refer to the global network of member firms of Baker Tilly International Limited, each of which is a separate and independent legal entity. Baker Tilly International, a UK company limited by guarantee, does not provide services to clients. Services are delivered regionally and nationally by the member firms of the Baker Tilly network.", "The information on this website is general. It is not a substitute for professional advice on your circumstances."],
-    "privacyTitle": "Privacy", "privacyText": ["This website does not use analytics or advertising cookies.", "If you contact us, we use the details you give us to respond to your enquiry. We handle personal data in line with Bahrain’s Personal Data Protection Law (Law No. 30 of 2018)."],
+    "disclaimerTitle": "Disclaimer",
+    "disclaimerText": [
+      "Baker Tilly Bahrain Audit Consulting trading as Baker Tilly is an independent member of Baker Tilly International. Baker Tilly International Limited is an English company. Baker Tilly International provides no professional services to clients. Each member firm is a separate and independent legal entity, and each describes itself as such. Baker Tilly Bahrain Audit Consulting is not Baker Tilly International’s agent and does not have the authority to bind Baker Tilly International or act on Baker Tilly International’s behalf. None of Baker Tilly International, Baker Tilly Bahrain Audit Consulting, nor any of the other member firms of Baker Tilly International has any liability for each other’s acts or omissions. The name Baker Tilly and its associated logo is used under licence from Baker Tilly International Limited.",
+      "The information on this website is general. It is not a substitute for professional advice on your circumstances."
+    ],
+    "privacyTitle": "Privacy",
+    "privacyText": [
+      "This website does not use analytics or advertising cookies.",
+      "If you contact us, we use the details you give us to respond to your enquiry. We handle personal data in line with Bahrain’s Personal Data Protection Law (Law No. 30 of 2018)."
+    ],
     "legalPending": "Draft wording. A Bahrain legal adviser must review this page before launch.",
-    "nfTitle": "We can’t find that page", "nfText": "It may have moved. Try the homepage or contact us."
+    "nfTitle": "We can’t find that page",
+    "nfText": "It may have moved. Try the homepage or contact us.",
+    "mobile": "Mobile"
   },
   "ar": {
-    "site": "بيكر تيلي البحرين", "tagline": "الآن، من أجل الغد", "skip": "انتقل إلى المحتوى", "menu": "القائمة", "close": "إغلاق",
-    "about": "من نحن", "services": "خدماتنا", "industries": "القطاعات", "people": "فريقنا", "contact": "تواصل معنا", "legal": "الشروط القانونية والخصوصية", "home": "الرئيسية", "allServices": "جميع الخدمات",
-    "otherLang": "English", "directory": "بيكر تيلي حول العالم", "readMore": "اقرأ المزيد", "viewProfile": "عرض الملف", "contactTeam": "تواصل مع الفريق",
-    "tbc": "بانتظار التأكيد", "draftBar": "مسودة للمراجعة. العناصر المظللة لم تُؤكد بعد.",
-    "heroSub": "خدمات التدقيق والضرائب والاستشارات والأمن السيبراني للشركات في البحرين.", "heroCta": "تعرّف علينا",
+    "site": "بيكر تيلي البحرين",
+    "tagline": "الآن، من أجل الغد",
+    "skip": "انتقل إلى المحتوى",
+    "menu": "القائمة",
+    "close": "إغلاق",
+    "about": "من نحن",
+    "services": "خدماتنا",
+    "industries": "القطاعات",
+    "people": "فريقنا",
+    "contact": "تواصل معنا",
+    "legal": "الشروط القانونية والخصوصية",
+    "home": "الرئيسية",
+    "allServices": "جميع الخدمات",
+    "otherLang": "English",
+    "directory": "بيكر تيلي حول العالم",
+    "readMore": "اقرأ المزيد",
+    "viewProfile": "عرض الملف",
+    "contactTeam": "تواصل مع الفريق",
+    "tbc": "بانتظار التأكيد",
+    "draftBar": "مسودة للمراجعة. العناصر المظللة لم تُؤكد بعد.",
+    "heroSub": "خدمات التدقيق والضرائب والاستشارات والأمن السيبراني للشركات في البحرين.",
+    "heroCta": "تعرّف علينا",
     "servicesIntro": "عندما تكون الأساسيات في أيدٍ أمينة، يمكنكم التركيز على ما يهم: تنمية أعمالكم.",
     "peopleIntro": "من يقودون عملنا، ومن ستتعاملون معهم مباشرة.",
-    "homePeople": "تعرّف على قيادتنا", "homePeopleCta": "تعرّف على الفريق",
-    "ctaTitle": "كل شيء يبدأ بمحادثة", "ctaText": "عن أهدافكم وأسئلتكم وتحدياتكم، وعن الرؤية والمشورة والعلاقة التي ستكسبونها.",
-    "aboutTitle": "معرفة محلية بقيادة الشركاء", "aboutText": ["تقدم بيكر تيلي البحرين خدمات التدقيق والتأكيد والضرائب والاستشارات والأمن السيبراني والتحول الرقمي للشركات في المملكة.", "يجمع قادتنا خبرات من شركات المحاسبة الأربع الكبرى ومن قطاعي الأعمال والمال في البحرين والسعودية. وعندما تعملون معنا، يبقى أحد الشركاء قريباً من عملكم من البداية إلى النهاية."],
+    "homePeople": "تعرّف على قيادتنا",
+    "homePeopleCta": "تعرّف على الفريق",
+    "ctaTitle": "كل شيء يبدأ بمحادثة",
+    "ctaText": "عن أهدافكم وأسئلتكم وتحدياتكم، وعن الرؤية والمشورة والعلاقة التي ستكسبونها.",
+    "aboutTitle": "معرفة محلية بقيادة الشركاء",
+    "aboutText": [
+      "تقدم بيكر تيلي البحرين خدمات التدقيق والتأكيد والضرائب والاستشارات والأمن السيبراني والتحول الرقمي للشركات في المملكة.",
+      "يجمع قادتنا خبرات من شركات المحاسبة الأربع الكبرى ومن قطاعي الأعمال والمال في البحرين والسعودية. وعندما تعملون معنا، يبقى أحد الشركاء قريباً من عملكم من البداية إلى النهاية."
+    ],
     "globalTitle": "حضور عالمي مترابط",
-    "globalText": ["نحن شركة عضو مستقلة في بيكر تيلي الدولية، إحدى أكبر عشر شبكات للخدمات المهنية في العالم.", "في بيكر تيلي، نهتم بكم وبالأثر الذي تصنعونه. ولهذا نلتزم التزاماً كاملاً بمسيرتكم أينما أخذتكم طموحاتكم. وفريقنا العالمي من الخبراء المحليين هنا لمساعدتكم على إطلاق إمكانات نموكم.", "لأن الخطوات التي تتخذونها اليوم ترسم غدكم. بيكر تيلي – الآن، من أجل الغد."],
-    "helpWith": "كيف يمكننا المساعدة", "yourContact": "للتواصل",
+    "globalText": [
+      "نحن شركة عضو مستقلة في بيكر تيلي الدولية، إحدى أكبر عشر شبكات للخدمات المهنية في العالم.",
+      "في بيكر تيلي، نهتم بكم وبالأثر الذي تصنعونه. ولهذا نلتزم التزاماً كاملاً بمسيرتكم أينما أخذتكم طموحاتكم. وفريقنا العالمي من الخبراء المحليين هنا لمساعدتكم على إطلاق إمكانات نموكم.",
+      "لأن الخطوات التي تتخذونها اليوم ترسم غدكم. بيكر تيلي – الآن، من أجل الغد."
+    ],
+    "helpWith": "كيف يمكننا المساعدة",
+    "yourContact": "للتواصل",
     "industriesIntro": "لكل قطاع تحدياته الخاصة. وقد عمل قادتنا مع هذه القطاعات ومن داخلها.",
-    "industryList": [["الخدمات المالية والمصرفية","البنوك وشركات الاستثمار والتأمين."],["الإنشاءات والعقارات","المقاولون والمطورون وملاك العقارات."],["النفط والغاز","شركات الطاقة والشركات الموردة لها."],["التصنيع","المنتجون، من المصانع المحلية إلى المجموعات الإقليمية."],["الرعاية الصحية","المستشفيات والعيادات ومقدمو الرعاية الصحية."],["الضيافة","الفنادق والمطاعم ومشغلو المرافق الترفيهية."]],
-    "back": "العودة إلى", "qualifications": "المؤهلات", "bioPending": "سيُضاف الملف التعريفي",
-    "office": "مكتبنا", "address": "العنوان", "phone": "الهاتف", "email": "البريد الإلكتروني", "network": "دليل الشبكة", "networkText": "تصفحوا الشبكة العالمية للشركات الأعضاء في بيكر تيلي.", "networkCta": "تصفح الشبكة",
-    "fName": "الاسم", "fEmail": "البريد الإلكتروني", "fCompany": "الشركة", "fMessage": "الرسالة", "fConsent": "قرأت وأوافق على", "submit": "إرسال", "required": "مطلوب",
+    "industryList": [
+      [
+        "الخدمات المالية والمصرفية",
+        "البنوك وشركات الاستثمار والتأمين."
+      ],
+      [
+        "الإنشاءات والعقارات",
+        "المقاولون والمطورون وملاك العقارات."
+      ],
+      [
+        "النفط والغاز",
+        "شركات الطاقة والشركات الموردة لها."
+      ],
+      [
+        "التصنيع",
+        "المنتجون، من المصانع المحلية إلى المجموعات الإقليمية."
+      ],
+      [
+        "الرعاية الصحية",
+        "المستشفيات والعيادات ومقدمو الرعاية الصحية."
+      ],
+      [
+        "الضيافة",
+        "الفنادق والمطاعم ومشغلو المرافق الترفيهية."
+      ]
+    ],
+    "back": "العودة إلى",
+    "qualifications": "المؤهلات",
+    "bioPending": "سيُضاف الملف التعريفي",
+    "office": "مكتبنا",
+    "address": "العنوان",
+    "phone": "الهاتف",
+    "email": "البريد الإلكتروني",
+    "network": "دليل الشبكة",
+    "networkText": "تصفحوا الشبكة العالمية للشركات الأعضاء في بيكر تيلي.",
+    "networkCta": "تصفح الشبكة",
+    "fName": "الاسم",
+    "fEmail": "البريد الإلكتروني",
+    "fCompany": "الشركة",
+    "fMessage": "الرسالة",
+    "fConsent": "قرأت وأوافق على",
+    "submit": "إرسال",
+    "required": "مطلوب",
     "disclaimer": "{legal}، وتمارس أعمالها باسم {trading}، عضو في الشبكة العالمية لشركة بيكر تيلي الدولية المحدودة، وأعضاؤها كيانات قانونية منفصلة ومستقلة.",
-    "disclaimerTitle": "إخلاء المسؤولية", "disclaimerText": ["تشير بيكر تيلي وبيكر تيلي الدولية إلى الشبكة العالمية للشركات الأعضاء في شركة بيكر تيلي الدولية المحدودة، وكل منها كيان قانوني منفصل ومستقل. ولا تقدم بيكر تيلي الدولية، وهي شركة بريطانية محدودة بالضمان، خدمات للعملاء. وتقدم الشركات الأعضاء في الشبكة الخدمات إقليمياً ومحلياً.", "المعلومات الواردة في هذا الموقع عامة، ولا تغني عن المشورة المهنية المتعلقة بظروفكم."],
-    "privacyTitle": "الخصوصية", "privacyText": ["لا يستخدم هذا الموقع ملفات تعريف الارتباط الخاصة بالتحليلات أو الإعلانات.", "إذا تواصلتم معنا، نستخدم البيانات التي تقدمونها للرد على استفساركم. ونتعامل مع البيانات الشخصية وفق قانون حماية البيانات الشخصية في البحرين (القانون رقم 30 لسنة 2018)."],
+    "disclaimerTitle": "إخلاء المسؤولية",
+    "disclaimerText": [
+      "شركتنا عضو مستقل في بيكر تيلي الدولية. وبيكر تيلي الدولية المحدودة شركة إنجليزية، ولا تقدم بيكر تيلي الدولية أي خدمات مهنية للعملاء. وكل شركة عضو كيان قانوني منفصل ومستقل، وتصف نفسها على هذا الأساس. وشركتنا ليست وكيلاً لبيكر تيلي الدولية، ولا تملك صلاحية إلزامها أو التصرف نيابة عنها. ولا تتحمل بيكر تيلي الدولية ولا شركتنا ولا أي من الشركات الأعضاء الأخرى أي مسؤولية عن أفعال أو تقصير بعضها البعض. ويُستخدم اسم بيكر تيلي والشعار المرتبط به بموجب ترخيص من بيكر تيلي الدولية المحدودة.",
+      "المعلومات الواردة في هذا الموقع عامة، ولا تغني عن المشورة المهنية المتعلقة بظروفكم."
+    ],
+    "privacyTitle": "الخصوصية",
+    "privacyText": [
+      "لا يستخدم هذا الموقع ملفات تعريف الارتباط الخاصة بالتحليلات أو الإعلانات.",
+      "إذا تواصلتم معنا، نستخدم البيانات التي تقدمونها للرد على استفساركم. ونتعامل مع البيانات الشخصية وفق قانون حماية البيانات الشخصية في البحرين (القانون رقم 30 لسنة 2018)."
+    ],
     "legalPending": "صياغة أولية. يجب أن يراجع مستشار قانوني في البحرين هذه الصفحة قبل الإطلاق.",
-    "nfTitle": "تعذر العثور على الصفحة", "nfText": "ربما نُقلت الصفحة. جرّبوا الصفحة الرئيسية أو تواصلوا معنا."
+    "nfTitle": "تعذر العثور على الصفحة",
+    "nfText": "ربما نُقلت الصفحة. جرّبوا الصفحة الرئيسية أو تواصلوا معنا.",
+    "mobile": "الهاتف المتحرك"
   }
 }
