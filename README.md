@@ -23,3 +23,24 @@ The contact form appears only when `contactFormEndpoint` is set to a service tha
 ## Carnac font
 
 The style guide requires Carnac for headings. It needs a licence (MyFonts). Roboto stands in until then. To switch, add the font file to `assets/fonts/` and uncomment the `@font-face` rule near the top of `src/styles.css`.
+
+## Hosting on GitHub Pages
+
+The site is published by `.github/workflows/pages.yml`. It runs only when someone starts it, so merging a change never publishes by accident.
+
+1. Settings > Pages > Source: choose **GitHub Actions**. A private repository needs GitHub Pro or higher for this; on GitHub Free the repository must be public.
+2. Actions > Publish website > Run workflow. Tick "Publish as draft" while items are still unconfirmed; otherwise the run stops if `npm run check:release` finds any.
+
+A published site is public even when the repository is private.
+
+### Connecting bakertilly.bh (DNS is in Cloudflare)
+
+Do this only when the site is ready to launch.
+
+1. In Settings > Pages, set the custom domain to `www.bakertilly.bh`, then run the workflow again.
+2. In Cloudflare DNS, add these records with the proxy off ("DNS only") so GitHub can issue the HTTPS certificate. Replace any existing website records for the same two names:
+   - `CNAME` `www` to `baderkamal-dev.github.io`
+   - `A` `@` to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`
+3. Back in Settings > Pages, tick "Enforce HTTPS".
+
+The firm's email uses the same domain. Do not change or delete the MX or TXT records.

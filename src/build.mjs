@@ -38,7 +38,7 @@ function ctx(lang, path) {
   const t = text[lang], other = lang === 'en' ? 'ar' : 'en';
   const full = (l, p) => (l === 'ar' ? 'ar/' : '') + p;           // 'ar/about/'
   const depth = full(lang, path).split('/').length - 1;
-  const base = preview ? '../'.repeat(depth) || './' : '/';
+  const base = preview ? '../'.repeat(depth) || './' : (process.env.BASE_PATH || '') + '/'; // BASE_PATH: set by GitHub Pages until the custom domain is on
   const url = (p, l = lang) => base + full(l, p) + (preview ? 'index.html' : '');
   const asset = p => base + 'assets/' + p;
   const tbc = what => `<mark class="tbc">${esc(t.tbc)}: ${esc(what)}</mark>`;
@@ -143,7 +143,7 @@ for (const p of partners) pages[`people/${p.slug}/`] = c => ({ title: p.name[c.l
   `<section class="banner profile"><img class="symbol" src="${c.asset('img/symbol-white.svg')}" alt="" width="71" height="79"><div class="wrap"><div>
 <a class="crumb" href="${c.url('people/')}" aria-label="${esc(c.t.back)} ${esc(c.t.people)}">${icon.back}<span>${c.t.people}</span></a>
 <h1>${esc(p.name[c.lang])}</h1><p class="job">${jobTitle(c, p)}</p><p>${c.t.site}</p>${linkedin(p)}<a class="btn green" href="${c.url('contact/')}">${c.t.contact}</a></div>${photo(c, p, 280)}</div></section>
-<section class="band"><div class="wrap narrow">${p.bio[c.lang] ? paras(p.bio[c.lang]) : `<p><mark class="tbc">${c.t.bioPending}</mark></p>`}<h2>${c.t.qualifications}</h2><p>${p.credentials[c.lang] ? esc(p.credentials[c.lang]) : c.tbc(c.t.qualifications)}</p></div></section>` });
+<section class="band"><div class="wrap narrow">${p.bio[c.lang] ? paras(p.bio[c.lang]) : `<p><mark class="tbc">${c.t.bioPending}</mark></p>`}<h2>${c.t.qualifications}</h2><p>${p.credentials[c.lang] ? esc(p.credentials[c.lang]) : c.tbc(c.t.qualifications)}</p>${p.email || p.mobile ? `<h2>${c.t.contact}</h2><dl>${p.email ? `<dt>${c.t.email}</dt><dd><a dir="ltr" href="mailto:${esc(p.email)}">${esc(p.email)}</a></dd>` : ''}${p.mobile ? `<dt>${c.t.mobile}</dt><dd><a dir="ltr" href="tel:${esc(p.mobile).replace(/\s/g, '')}">${esc(p.mobile)}</a></dd>` : ''}</dl>` : ''}</div></section>` });
 
 // ---------- write ----------
 function layout(c, page) {
